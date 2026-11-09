@@ -5,3 +5,9 @@ Sequence diagram(s) - if relevant: show interactions between actors and the syst
 Class diagram(s) - if relevant: show the object classes in the system and the associations between these classes.
 
 Architectural patterns: layered architecture, repository architecture, client-server architecture, pipe and filter architecture
+
+1. Performance
+2. Security
+3. Safety
+4. Availability
+5. Maintainability
