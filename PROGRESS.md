@@ -2,9 +2,10 @@
 
 ## Architect skill content (2026-11-09)
 
-- Added `.github/skills/architect/SKILL.md` with only the five requested lines.
+- Added `.github/skills/architect/SKILL.md` with the requested diagram descriptions.
 - Completed the use case diagram line with the requested system/environment description.
-- Verification: exact first-line comparison and `git diff --check`.
+- Added the requested architectural patterns line.
+- Verification: exact architectural patterns comparison and `git diff --check`.
 - Metadata was intentionally omitted to preserve the requested content.
 - No remaining work for this addition.
 
