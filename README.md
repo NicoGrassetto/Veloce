@@ -26,6 +26,13 @@ The project brings together clear instructions, repeatable workflows, and practi
 
 Veloce is intentionally tool- and model-agnostic. The goal is not to prescribe a single way to write software, but to provide a dependable foundation that teams can adapt to their own stack and standards.
 
+## Optional Bend workflow
+
+For a Bend project, invoke `/use-bend` or say "use Bend" in an agent that
+supports project skills. The [skill](.github/skills/use-bend/SKILL.md) guides
+law review, proofs, and suitable parallelism; agents without skill support can
+read it directly. Bend is not required for other projects or installed by Veloce.
+
 ## License
 
 Veloce is available under the [MIT License](LICENSE), with the exception of the

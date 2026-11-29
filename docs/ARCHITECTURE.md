@@ -14,3 +14,7 @@ harness, not a prescribed application stack. See the [project overview](../READM
 No application language, runtime, framework, database, or deployment platform is
 currently selected. Those technologies are chosen for each adopting project
 from its requirements and constraints; Veloce does not mandate them.
+
+The optional [`use-bend` skill](../.github/skills/use-bend/SKILL.md) provides
+Bend-specific law and proof guidance when an adopting project chooses Bend.
+Bend is not a runtime dependency of the harness.

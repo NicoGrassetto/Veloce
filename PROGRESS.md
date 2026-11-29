@@ -1,5 +1,27 @@
 # PROGRESS.md
 
+## Bend workflow and skill (2026-11-29)
+
+- Added opt-in Bend guidance and the `/use-bend` skill for reviewed laws,
+  proofs, suitable parallelism, and upstream issue reporting.
+- Reconciled `AGENTS.md` and `.github/copilot-instructions.md`, preserving
+  their existing project and repository workflow guidance.
+- Documented that Bend is optional and is not installed by Veloce. Recorded
+  the feature without assigning a passing state.
+- Verification: Copilot discovers `use-bend`; its YAML frontmatter parses;
+  shared instructions match; local links, workflow coverage, and
+  `git diff --check` pass.
+- Verified Bend 2.0.40 in isolated session storage: `bend guide`,
+  `bend guide shaders`, and a sample proof passed. The ordinary proof
+  check rejected a broken implementation, an open law, and a missing law import.
+- `--verdict` could not run because the required Lean toolchain or built
+  `BENDTT` kernel is unavailable. Bend is not installed on the regular PATH.
+- No Makefile, baseline smoke test, feature-state verification script, or
+  end-to-end skill invocation check is configured. Copilot also reports the
+  existing `scope` and `system-design` placeholders have no valid frontmatter.
+- Remaining: verify an actual skill invocation and a kernel-backed proof in an
+  environment with Bend and its verdict prerequisites.
+
 ## Architect technology overview (2026-11-12)
 
 - Added a brief technology-stack section to `/architect` and its output outline,
